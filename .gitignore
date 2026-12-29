@@ -1,0 +1,10 @@
+.env
+.DS_Store
+.idea/
+.vscode/
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+backend/vendor/
+*.log
